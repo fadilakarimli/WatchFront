@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>Göstəricilər | VAXT</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="VAXT ana səhifə"><span class="brand-mark" aria-hidden="true"></span>VAXT<span class="wordmark-detail">SAAT ATELYESİ</span></a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menyu</button>
+      <nav id="navigation" aria-label="Əsas menyu">
+        <a href="index.html">Ana səhifə</a>
+        <a href="shop-list.html">Mağaza</a>
+        <a href="product-list.html">Məhsul siyahısı</a>
+        <a href="accordion.html">Suallar</a>
+        <a href="progress.html" aria-current="page">Göstəricilər</a>
+        <a href="tab.html">Məlumat</a>
+      </nav>
+      <button type="button" class="cart-toggle" aria-haspopup="dialog"><span>Səbət</span><span class="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title" id="progress-title">
+      <div class="container"><h1>Göstəricilər</h1><p>Seçilmiş modellərin 100 ballıq nümunə qiymətləndirməsi</p></div>
+    </section>
+    <section id="progress" class="container section-space progress-grid" aria-label="Model göstəriciləri">
+      <article class="progress-card"><h2>Marina 01</h2>
+        <div class="progress-item"><div><label for="score-0-0">Suya davamlılıq</label><span>85%</span></div><progress id="score-0-0" value="85" max="100">85%</progress></div><div class="progress-item"><div><label for="score-0-1">Oxunaqlılıq</label><span>95%</span></div><progress id="score-0-1" value="95" max="100">95%</progress></div><div class="progress-item"><div><label for="score-0-2">Kəmər rahatlığı</label><span>88%</span></div><progress id="score-0-2" value="88" max="100">88%</progress></div>
+      </article><article class="progress-card"><h2>Linea 36</h2>
+        <div class="progress-item"><div><label for="score-1-0">Yüngüllük</label><span>96%</span></div><progress id="score-1-0" value="96" max="100">96%</progress></div><div class="progress-item"><div><label for="score-1-1">Oxunaqlılıq</label><span>90%</span></div><progress id="score-1-1" value="90" max="100">90%</progress></div><div class="progress-item"><div><label for="score-1-2">Kəmər rahatlığı</label><span>92%</span></div><progress id="score-1-2" value="92" max="100">92%</progress></div>
+      </article><article class="progress-card"><h2>Tempo Chrono</h2>
+        <div class="progress-item"><div><label for="score-2-0">Suya davamlılıq</label><span>75%</span></div><progress id="score-2-0" value="75" max="100">75%</progress></div><div class="progress-item"><div><label for="score-2-1">Oxunaqlılıq</label><span>87%</span></div><progress id="score-2-1" value="87" max="100">87%</progress></div><div class="progress-item"><div><label for="score-2-2">Kəmər rahatlığı</label><span>83%</span></div><progress id="score-2-2" value="83" max="100">83%</progress></div>
+      </article>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="wordmark" href="index.html">VAXT</a><p>Qol saatları və saat atelyesi.</p></div>
+      <div><h2>Mağaza</h2><a href="shop-list.html">Saat kolleksiyası</a><a href="product-list.html">Məhsul siyahısı</a></div>
+      <div><h2>Müştəri xidməti</h2><a href="accordion.html">Tez-tez verilən suallar</a><a href="tab.html">Çatdırılma və servis</a></div>
+      <div><h2>VAXT haqqında</h2><a href="progress.html">Göstəricilər</a><a href="index.html#about">Atelyemiz</a></div>
+    </div>
+    <div class="container footer-bottom">© VAXT Saat Atelyesi</div>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><button class="close-cart" aria-label="Bağla">×</button></form>
+    <h2 id="cart-title">Səbət</h2>
+    <ul class="cart-items"></ul>
+    <p class="cart-total"></p>
+  </dialog>
+  <div class="sr-only" role="status" id="site-status"></div>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>Mağaza | VAXT</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="VAXT ana səhifə"><span class="brand-mark" aria-hidden="true"></span>VAXT<span class="wordmark-detail">SAAT ATELYESİ</span></a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menyu</button>
+      <nav id="navigation" aria-label="Əsas menyu">
+        <a href="index.html">Ana səhifə</a>
+        <a href="shop-list.html" aria-current="page">Mağaza</a>
+        <a href="product-list.html">Məhsul siyahısı</a>
+        <a href="accordion.html">Suallar</a>
+        <a href="progress.html">Göstəricilər</a>
+        <a href="tab.html">Məlumat</a>
+      </nav>
+      <button type="button" class="cart-toggle" aria-haspopup="dialog"><span>Səbət</span><span class="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title" id="shop-list-title">
+      <div class="container"><h1>Mağaza</h1><p>VAXT qol saatı kolleksiyası</p></div>
+    </section>
+    <section id="shop-list" class="container section-space" aria-labelledby="shop-heading">
+      <h2 id="shop-heading">Seçilmiş modellər</h2>
+      <div class="product-grid">
+        <article class="product-item" data-category="Diver" data-name="Marina 01">
+    <div class="product-image"><img src="img/watch-1.jpg" alt="Marina 01 qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Diver</p>
+    <h3>Marina 01</h3>
+    <p class="product-price">349 ₼</p>
+    <button type="button" class="add-to-cart" data-product="0" aria-label="Marina 01 saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Xronoqraf" data-name="Tempo Chrono">
+    <div class="product-image"><img src="img/watch-3.jpg" alt="Tempo Chrono qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Xronoqraf</p>
+    <h3>Tempo Chrono</h3>
+    <p class="product-price">420 ₼</p>
+    <button type="button" class="add-to-cart" data-product="2" aria-label="Tempo Chrono saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Mexaniki" data-name="Verde Automatic">
+    <div class="product-image"><img src="img/watch-5.jpg" alt="Verde Automatic qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Mexaniki</p>
+    <h3>Verde Automatic</h3>
+    <p class="product-price">499 ₼</p>
+    <button type="button" class="add-to-cart" data-product="4" aria-label="Verde Automatic saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Klassik" data-name="Solis Gold">
+    <div class="product-image"><img src="img/watch-8.jpg" alt="Solis Gold qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Klassik</p>
+    <h3>Solis Gold</h3>
+    <p class="product-price">379 ₼</p>
+    <button type="button" class="add-to-cart" data-product="7" aria-label="Solis Gold saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      </div>
+    </section>
+    <section id="products" class="container section-space" aria-labelledby="shop-categories">
+      <h2 id="shop-categories">Kateqoriyalar</h2>
+      <div class="shop-categories">
+        <a href="product-list.html?kateqoriya=Klassik"><img src="img/watch-2.jpg" alt="" width="380" height="380" loading="lazy"><span>Klassik</span></a><a href="product-list.html?kateqoriya=Mexaniki"><img src="img/watch-5.jpg" alt="" width="380" height="380" loading="lazy"><span>Mexaniki</span></a><a href="product-list.html?kateqoriya=Xronoqraf"><img src="img/watch-3.jpg" alt="" width="380" height="380" loading="lazy"><span>Xronoqraf</span></a><a href="product-list.html?kateqoriya=Diver"><img src="img/watch-1.jpg" alt="" width="380" height="380" loading="lazy"><span>Diver</span></a><a href="product-list.html?kateqoriya=G%C3%BCnd%C9%99lik"><img src="img/watch-6.jpg" alt="" width="380" height="380" loading="lazy"><span>Gündəlik</span></a><a href="product-list.html?kateqoriya=%C4%B0dman"><img src="img/watch-7.jpg" alt="" width="380" height="380" loading="lazy"><span>İdman</span></a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="wordmark" href="index.html">VAXT</a><p>Qol saatları və saat atelyesi.</p></div>
+      <div><h2>Mağaza</h2><a href="shop-list.html">Saat kolleksiyası</a><a href="product-list.html">Məhsul siyahısı</a></div>
+      <div><h2>Müştəri xidməti</h2><a href="accordion.html">Tez-tez verilən suallar</a><a href="tab.html">Çatdırılma və servis</a></div>
+      <div><h2>VAXT haqqında</h2><a href="progress.html">Göstəricilər</a><a href="index.html#about">Atelyemiz</a></div>
+    </div>
+    <div class="container footer-bottom">© VAXT Saat Atelyesi</div>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><button class="close-cart" aria-label="Bağla">×</button></form>
+    <h2 id="cart-title">Səbət</h2>
+    <ul class="cart-items"></ul>
+    <p class="cart-total"></p>
+  </dialog>
+  <div class="sr-only" role="status" id="site-status"></div>
+</body>
+</html>

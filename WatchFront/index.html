@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>Ana səhifə | VAXT</title>
+  <link rel="stylesheet" href="owlcarousel/owl.carousel.min.css">
+  <link rel="stylesheet" href="owlcarousel/owl.theme.default.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/jquery.min.js" defer></script>
+  <script src="owlcarousel/owl.carousel.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="VAXT ana səhifə"><span class="brand-mark" aria-hidden="true"></span>VAXT<span class="wordmark-detail">SAAT ATELYESİ</span></a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menyu</button>
+      <nav id="navigation" aria-label="Əsas menyu">
+        <a href="index.html" aria-current="page">Ana səhifə</a>
+        <a href="shop-list.html">Mağaza</a>
+        <a href="product-list.html">Məhsul siyahısı</a>
+        <a href="accordion.html">Suallar</a>
+        <a href="progress.html">Göstəricilər</a>
+        <a href="tab.html">Məlumat</a>
+      </nav>
+      <button type="button" class="cart-toggle" aria-haspopup="dialog"><span>Səbət</span><span class="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section id="slider" aria-labelledby="hero-title">
+      <div class="hero-rotator owl-theme">
+        <div class="hero-slide">
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <p class="collection-label">MARINA KOLLEKSİYASI</p>
+              <h1 id="hero-title">Vaxtın öz<br> <em>üslubu</em> var.</h1>
+              <p>Gündəlik ritminizə uyğun saatı kəşf edin. Klassik modellərdən mexaniki kolleksiyalara qədər.</p>
+              <a class="button" href="shop-list.html">Kolleksiyaya bax <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-slide hero-slide-classic">
+          <div class="container hero-inner">
+            <div class="hero-copy">
+              <p class="collection-label">LINEA KOLLEKSİYASI</p>
+              <h2 class="hero-heading">Klassik <em>Linea</em></h2>
+              <p>İncə korpus, açıq siferblat və təbii rəngli dəri kəmər.</p>
+              <a class="button" href="product-list.html?kateqoriya=Klassik">Klassik saatlara bax <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="products" class="container section-space" aria-labelledby="products-title">
+      <div class="catalog-heading"><h2 id="products-title">Seçilmiş saatlar</h2><a href="product-list.html">Bütün saatlar <span aria-hidden="true">↗</span></a></div>
+      <div class="category" role="group" aria-label="Saat kateqoriyaları">
+      <button type="button" data-filter="Hamısı" aria-pressed="true">Hamısı</button><button type="button" data-filter="Klassik" aria-pressed="false">Klassik</button><button type="button" data-filter="Mexaniki" aria-pressed="false">Mexaniki</button><button type="button" data-filter="Xronoqraf" aria-pressed="false">Xronoqraf</button><button type="button" data-filter="Diver" aria-pressed="false">Diver</button><button type="button" data-filter="Gündəlik" aria-pressed="false">Gündəlik</button><button type="button" data-filter="İdman" aria-pressed="false">İdman</button>
+    </div>
+      <div class="product-grid">
+        <article class="product-item" data-category="Diver" data-name="Marina 01">
+    <div class="product-image"><img src="img/watch-1.jpg" alt="Marina 01 qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Diver</p>
+    <h3>Marina 01</h3>
+    <p class="product-price">349 ₼</p>
+    <button type="button" class="add-to-cart" data-product="0" aria-label="Marina 01 saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Klassik" data-name="Linea 36">
+    <div class="product-image"><img src="img/watch-2.jpg" alt="Linea 36 qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Klassik</p>
+    <h3>Linea 36</h3>
+    <p class="product-price">229 ₼</p>
+    <button type="button" class="add-to-cart" data-product="1" aria-label="Linea 36 saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Xronoqraf" data-name="Tempo Chrono">
+    <div class="product-image"><img src="img/watch-3.jpg" alt="Tempo Chrono qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Xronoqraf</p>
+    <h3>Tempo Chrono</h3>
+    <p class="product-price">420 ₼</p>
+    <button type="button" class="add-to-cart" data-product="2" aria-label="Tempo Chrono saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Klassik" data-name="Aurum Classic">
+    <div class="product-image"><img src="img/watch-4.jpg" alt="Aurum Classic qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Klassik</p>
+    <h3>Aurum Classic</h3>
+    <p class="product-price">285 ₼</p>
+    <button type="button" class="add-to-cart" data-product="3" aria-label="Aurum Classic saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Mexaniki" data-name="Verde Automatic">
+    <div class="product-image"><img src="img/watch-5.jpg" alt="Verde Automatic qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Mexaniki</p>
+    <h3>Verde Automatic</h3>
+    <p class="product-price">499 ₼</p>
+    <button type="button" class="add-to-cart" data-product="4" aria-label="Verde Automatic saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Gündəlik" data-name="Terra Field">
+    <div class="product-image"><img src="img/watch-6.jpg" alt="Terra Field qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Gündəlik</p>
+    <h3>Terra Field</h3>
+    <p class="product-price">249 ₼</p>
+    <button type="button" class="add-to-cart" data-product="5" aria-label="Terra Field saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="İdman" data-name="Vector Sport">
+    <div class="product-image"><img src="img/watch-7.jpg" alt="Vector Sport qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">İdman</p>
+    <h3>Vector Sport</h3>
+    <p class="product-price">315 ₼</p>
+    <button type="button" class="add-to-cart" data-product="6" aria-label="Vector Sport saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      <article class="product-item" data-category="Klassik" data-name="Solis Gold">
+    <div class="product-image"><img src="img/watch-8.jpg" alt="Solis Gold qol saatı" width="380" height="380" loading="lazy"></div>
+    <p class="product-type">Klassik</p>
+    <h3>Solis Gold</h3>
+    <p class="product-price">379 ₼</p>
+    <button type="button" class="add-to-cart" data-product="7" aria-label="Solis Gold saatını səbətə əlavə et">Səbətə əlavə et</button>
+  </article>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container about-layout">
+        <img src="img/workshop.jpg" alt="Saat atelyesinin kolleksiyasından qol saatı" loading="lazy">
+        <div><h2>Doğru saatı seçin</h2><p>Korpus ölçüsündən kəmər materialına qədər hər detal saatın biləyinizdə necə oturmasına təsir edir.</p>
+          <ul><li>Gündəlik istifadə üçün yüngül kəmərlər</li><li>Avtomatik və kvars mexanizmlər</li><li>Suya davamlı idman modelləri</li></ul>
+          <a class="text-link" href="tab.html">Saatlar haqqında ətraflı ↗</a></div>
+      </div>
+    </section>
+    <section id="experts" class="container section-space centered">
+      <h2>Saat mütəxəssisləri</h2>
+      <div class="expert-grid">
+        <article><h3>Aylin Rzayeva</h3><p>Kolleksiya üzrə məsləhətçi</p></article>
+        <article><h3>Murad Əliyev</h3><p>Mexanizm ustası</p></article>
+        <article><h3>Nigar Həsənova</h3><p>Saat və kəmər seçimi</p></article>
+        <article><h3>Elvin Quliyev</h3><p>Servis üzrə mütəxəssis</p></article>
+      </div>
+    </section>
+    <section id="subscribe" class="centered">
+      <div class="container"><h2>Yeni kolleksiyalardan xəbərdar olun</h2>
+        <form id="subscribe-form"><label class="sr-only" for="email">E-poçt ünvanı</label><input type="email" id="email" required placeholder="E-poçt ünvanınız"><button class="button" type="submit">Abunə ol</button></form>
+        <p id="subscribe-status" role="status"></p>
+      </div>
+    </section>
+    <section id="blog" class="container section-space">
+      <h2 class="centered">Bloqdan</h2>
+      <div class="blog-grid">
+        <article><img src="img/watch-5.jpg" alt="Yaşıl siferblatlı mexaniki saat" loading="lazy"><h3>Mexaniki saat necə işləyir?</h3><p>Yayda yığılan enerji dişli çarxlar vasitəsilə əqrəblərə ötürülür.</p></article>
+        <article><img src="img/watch-2.jpg" alt="Dəri kəmərli klassik saat" loading="lazy"><h3>Kəmər materialını necə seçək?</h3><p>Dəri kəmər klassik görünüş, polad qolbaq isə gündəlik istifadə üçün rahat seçimdir.</p></article>
+        <article><img src="img/watch-1.jpg" alt="Göy siferblatlı diver saatı" loading="lazy"><h3>Suya davamlılıq nə deməkdir?</h3><p>Saatı suya salmazdan əvvəl istehsalçının model üçün göstərdiyi istifadə qaydalarını oxuyun.</p></article>
+      </div>
+    </section>
+    <section id="say" class="centered">
+      <div class="container"><h2>Müştəri rəyləri</h2>
+        <div class="reviews owl-theme">
+          <figure><blockquote>Linea 36 biləyimdə yüngül oturur. Dəri kəmərin rəngi də fotodakı kimidir.</blockquote><figcaption>Leyla M.</figcaption></figure>
+          <figure><blockquote>Marina 01-in göy siferblatı gün işığında daha aydın görünür.</blockquote><figcaption>Orxan A.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section id="instagram" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" class="sr-only">Saat qalereyası</h2>
+      <div class="gallery owl-theme">
+        <img src="img/watch-1.jpg" alt="Marina 01" width="380" height="380" loading="lazy"><img src="img/watch-5.jpg" alt="Verde Automatic" width="380" height="380" loading="lazy"><img src="img/watch-3.jpg" alt="Tempo Chrono" width="380" height="380" loading="lazy"><img src="img/watch-8.jpg" alt="Solis Gold" width="380" height="380" loading="lazy"><img src="img/watch-2.jpg" alt="Linea 36" width="380" height="380" loading="lazy"><img src="img/watch-7.jpg" alt="Vector Sport" width="380" height="380" loading="lazy">
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="wordmark" href="index.html">VAXT</a><p>Qol saatları və saat atelyesi.</p></div>
+      <div><h2>Mağaza</h2><a href="shop-list.html">Saat kolleksiyası</a><a href="product-list.html">Məhsul siyahısı</a></div>
+      <div><h2>Müştəri xidməti</h2><a href="accordion.html">Tez-tez verilən suallar</a><a href="tab.html">Çatdırılma və servis</a></div>
+      <div><h2>VAXT haqqında</h2><a href="progress.html">Göstəricilər</a><a href="index.html#about">Atelyemiz</a></div>
+    </div>
+    <div class="container footer-bottom">© VAXT Saat Atelyesi</div>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><button class="close-cart" aria-label="Bağla">×</button></form>
+    <h2 id="cart-title">Səbət</h2>
+    <ul class="cart-items"></ul>
+    <p class="cart-total"></p>
+  </dialog>
+  <div class="sr-only" role="status" id="site-status"></div>
+</body>
+</html>

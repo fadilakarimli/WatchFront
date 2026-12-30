@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>Məlumat | VAXT</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="VAXT ana səhifə"><span class="brand-mark" aria-hidden="true"></span>VAXT<span class="wordmark-detail">SAAT ATELYESİ</span></a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menyu</button>
+      <nav id="navigation" aria-label="Əsas menyu">
+        <a href="index.html">Ana səhifə</a>
+        <a href="shop-list.html">Mağaza</a>
+        <a href="product-list.html">Məhsul siyahısı</a>
+        <a href="accordion.html">Suallar</a>
+        <a href="progress.html">Göstəricilər</a>
+        <a href="tab.html" aria-current="page">Məlumat</a>
+      </nav>
+      <button type="button" class="cart-toggle" aria-haspopup="dialog"><span>Səbət</span><span class="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title" id="tab-title">
+      <div class="container"><h1>Saat haqqında məlumat</h1><p>Mexanizmlər, kəmərlər və qulluq</p></div>
+    </section>
+    <section id="tab" class="container section-space tab-grid" aria-label="Məlumat bölmələri">
+      <div class="tab-group tab1">
+        <div role="tablist" aria-label="Mexanizmlər">
+          <button type="button" role="tab" id="tab-0-0" aria-selected="true" tabindex="0" aria-controls="panel-0-0">Mexaniki</button><button type="button" role="tab" id="tab-0-1" aria-selected="false" tabindex="-1" aria-controls="panel-0-1">Kvars</button><button type="button" role="tab" id="tab-0-2" aria-selected="false" tabindex="-1" aria-controls="panel-0-2">Xronoqraf</button>
+        </div>
+        <div role="tabpanel" id="panel-0-0" aria-labelledby="tab-0-0" tabindex="0"><p>Mexaniki modellər yayı əl ilə və ya bilək hərəkəti ilə qurur.</p></div><div role="tabpanel" id="panel-0-1" aria-labelledby="tab-0-1" tabindex="0" hidden><p>Kvars saatlarında zamanın ölçülməsini kristalın sabit titrəyişi təmin edir.</p></div><div role="tabpanel" id="panel-0-2" aria-labelledby="tab-0-2" tabindex="0" hidden><p>Xronoqraf saatın ayrıca saniyəölçən funksiyasıdır.</p></div>
+      </div><div class="tab-group tab2">
+        <div role="tablist" aria-label="Kəmərlər">
+          <button type="button" role="tab" id="tab-1-0" aria-selected="true" tabindex="0" aria-controls="panel-1-0">Dəri</button><button type="button" role="tab" id="tab-1-1" aria-selected="false" tabindex="-1" aria-controls="panel-1-1">Polad</button><button type="button" role="tab" id="tab-1-2" aria-selected="false" tabindex="-1" aria-controls="panel-1-2">Kauçuk</button>
+        </div>
+        <div role="tabpanel" id="panel-1-0" aria-labelledby="tab-1-0" tabindex="0"><p>Dəri kəməri quru saxlayın və yumşaq parça ilə silin.</p></div><div role="tabpanel" id="panel-1-1" aria-labelledby="tab-1-1" tabindex="0" hidden><p>Polad qolbağı yumşaq parça ilə təmizləyin.</p></div><div role="tabpanel" id="panel-1-2" aria-labelledby="tab-1-2" tabindex="0" hidden><p>Kauçuk kəmər idman və aktiv istifadə üçün əlverişlidir.</p></div>
+      </div><div class="tab-group tab3">
+        <div role="tablist" aria-label="Alış məlumatları">
+          <button type="button" role="tab" id="tab-2-0" aria-selected="true" tabindex="0" aria-controls="panel-2-0">Çatdırılma</button><button type="button" role="tab" id="tab-2-1" aria-selected="false" tabindex="-1" aria-controls="panel-2-1">Ölçü</button><button type="button" role="tab" id="tab-2-2" aria-selected="false" tabindex="-1" aria-controls="panel-2-2">Qulluq</button>
+        </div>
+        <div role="tabpanel" id="panel-2-0" aria-labelledby="tab-2-0" tabindex="0"><p>Bakı üzrə çatdırılma adətən 1–2 iş günü çəkir.</p></div><div role="tabpanel" id="panel-2-1" aria-labelledby="tab-2-1" tabindex="0" hidden><p>Korpus diametrini və biləyinizin çevrəsini nəzərə alın.</p></div><div role="tabpanel" id="panel-2-2" aria-labelledby="tab-2-2" tabindex="0" hidden><p>Saatı güclü maqnitdən və kəskin temperatur dəyişikliklərindən qoruyun.</p></div>
+      </div><div class="tab-group tab4">
+        <div role="tablist" aria-label="Servis" aria-orientation="vertical">
+          <button type="button" role="tab" id="tab-3-0" aria-selected="true" tabindex="0" aria-controls="panel-3-0">Batareya</button><button type="button" role="tab" id="tab-3-1" aria-selected="false" tabindex="-1" aria-controls="panel-3-1">Su</button><button type="button" role="tab" id="tab-3-2" aria-selected="false" tabindex="-1" aria-controls="panel-3-2">Servis</button>
+        </div>
+        <div role="tabpanel" id="panel-3-0" aria-labelledby="tab-3-0" tabindex="0"><p>Kvars saat dayananda batareyanı ustada yoxladın.</p></div><div role="tabpanel" id="panel-3-1" aria-labelledby="tab-3-1" tabindex="0" hidden><p>Saatın suya davamlılığını istehsalçının təlimatına əsasən qiymətləndirin.</p></div><div role="tabpanel" id="panel-3-2" aria-labelledby="tab-3-2" tabindex="0" hidden><p>Mexanizmin baxım intervalı modeldən və istifadədən asılıdır.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="wordmark" href="index.html">VAXT</a><p>Qol saatları və saat atelyesi.</p></div>
+      <div><h2>Mağaza</h2><a href="shop-list.html">Saat kolleksiyası</a><a href="product-list.html">Məhsul siyahısı</a></div>
+      <div><h2>Müştəri xidməti</h2><a href="accordion.html">Tez-tez verilən suallar</a><a href="tab.html">Çatdırılma və servis</a></div>
+      <div><h2>VAXT haqqında</h2><a href="progress.html">Göstəricilər</a><a href="index.html#about">Atelyemiz</a></div>
+    </div>
+    <div class="container footer-bottom">© VAXT Saat Atelyesi</div>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><button class="close-cart" aria-label="Bağla">×</button></form>
+    <h2 id="cart-title">Səbət</h2>
+    <ul class="cart-items"></ul>
+    <p class="cart-total"></p>
+  </dialog>
+  <div class="sr-only" role="status" id="site-status"></div>
+</body>
+</html>

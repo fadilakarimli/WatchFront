@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="az">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2a">
+  <title>Suallar | VAXT</title>
+  
+  <link rel="stylesheet" href="css/style.css">
+  
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <a class="wordmark" href="index.html" aria-label="VAXT ana səhifə"><span class="brand-mark" aria-hidden="true"></span>VAXT<span class="wordmark-detail">SAAT ATELYESİ</span></a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menyu</button>
+      <nav id="navigation" aria-label="Əsas menyu">
+        <a href="index.html">Ana səhifə</a>
+        <a href="shop-list.html">Mağaza</a>
+        <a href="product-list.html">Məhsul siyahısı</a>
+        <a href="accordion.html" aria-current="page">Suallar</a>
+        <a href="progress.html">Göstəricilər</a>
+        <a href="tab.html">Məlumat</a>
+      </nav>
+      <button type="button" class="cart-toggle" aria-haspopup="dialog"><span>Səbət</span><span class="cart-count">0</span></button>
+    </div>
+  </header>
+  <main>
+    <section class="page-title" id="accordion-title">
+      <div class="container"><h1>Tez-tez verilən suallar</h1><p>Saat seçimi, qulluq və çatdırılma</p></div>
+    </section>
+    <section id="accordion" class="container section-space accordion-grid" aria-label="Suallar və cavablar">
+      <div class="accordion-group">
+        <details name="faq-0" open><summary>Çatdırılma neçə gün çəkir?</summary><p>Bakı üzrə çatdırılma adətən 1–2 iş günü çəkir.</p></details><details name="faq-0"><summary>Saatı necə seçə bilərəm?</summary><p>Əvvəlcə mexanizm növünə, korpus ölçüsünə və kəmər materialına baxın.</p></details><details name="faq-0"><summary>Qiymətlər hansı valyutadadır?</summary><p>Kataloqdakı qiymətlər manatla göstərilir.</p></details>
+      </div><div class="accordion-group">
+        <details name="faq-1" open><summary>Suya davamlılıq göstəricisi harada yazılır?</summary><p>Göstərici adətən korpusun arxa qapağında və modelin sənədlərində yazılır.</p></details><details name="faq-1"><summary>Kəməri dəyişdirmək olur?</summary><p>Çıxarıla bilən kəməri eyni enli uyğun kəmərlə əvəz etmək olar.</p></details><details name="faq-1"><summary>Qolbağı necə tənzimləyim?</summary><p>Polad qolbaqdan ölçüyə uyğun sayda halqa çıxarılır.</p></details>
+      </div><div class="accordion-group accordion-color">
+        <details name="faq-2" open><summary>Mexaniki saat batareya ilə işləyir?</summary><p>Mexaniki saatın enerjisi yaydan gəlir. Avtomatik modellərdə bilək hərəkəti yayı qurur.</p></details><details name="faq-2"><summary>Kvars saat nə ilə işləyir?</summary><p>Kvars mexanizmi adətən batareyadan enerji alır.</p></details><details name="faq-2"><summary>Saatı necə saxlayım?</summary><p>Quru yerdə, güclü maqnit və birbaşa günəş işığından uzaqda saxlayın.</p></details>
+      </div><div class="accordion-group accordion-color">
+        <details name="faq-3" open><summary>Dəri kəməri necə təmizləyim?</summary><p>Yumşaq, azca nəm parça ilə silin və otaq temperaturunda qurudun.</p></details><details name="faq-3"><summary>Saatı evdə aça bilərəm?</summary><p>Korpusun açılması və contaların dəyişdirilməsi üçün saat ustasına müraciət edin.</p></details><details name="faq-3"><summary>Servis məlumatları haradadır?</summary><p>Servis və qulluq məlumatlarına Məlumat səhifəsindən baxa bilərsiniz.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container footer-grid">
+      <div><a class="wordmark" href="index.html">VAXT</a><p>Qol saatları və saat atelyesi.</p></div>
+      <div><h2>Mağaza</h2><a href="shop-list.html">Saat kolleksiyası</a><a href="product-list.html">Məhsul siyahısı</a></div>
+      <div><h2>Müştəri xidməti</h2><a href="accordion.html">Tez-tez verilən suallar</a><a href="tab.html">Çatdırılma və servis</a></div>
+      <div><h2>VAXT haqqında</h2><a href="progress.html">Göstəricilər</a><a href="index.html#about">Atelyemiz</a></div>
+    </div>
+    <div class="container footer-bottom">© VAXT Saat Atelyesi</div>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><button class="close-cart" aria-label="Bağla">×</button></form>
+    <h2 id="cart-title">Səbət</h2>
+    <ul class="cart-items"></ul>
+    <p class="cart-total"></p>
+  </dialog>
+  <div class="sr-only" role="status" id="site-status"></div>
+</body>
+</html>
